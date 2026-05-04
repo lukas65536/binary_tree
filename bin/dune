@@ -1,0 +1,4 @@
+(executable
+ (public_name binary_tree)
+ (name main)
+ (libraries binary_tree))
